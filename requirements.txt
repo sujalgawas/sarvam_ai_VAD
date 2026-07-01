@@ -1,0 +1,5 @@
+numpy
+scipy
+kagglehub
+torch
+torchaudio
