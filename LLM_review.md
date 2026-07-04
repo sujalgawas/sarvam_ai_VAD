@@ -65,3 +65,12 @@ def generate_test_audio(filename="test_audio.wav"):
 
 if __name__ == "__main__":
     generate_test_audio()
+```
+
+# Gemini's recommenations to make it better
+
+1. Remove x.mean(dim=1) to output dense frame-level ($10\text{ms}$) predictions.
+
+2. Change the GRU to bidirectional=False and pass the hidden state tensor h across sequential chunks for streaming inference.
+
+3. Replace Log-Mel scaling (AmplitudeToDB) with PCEN to eliminate fan noise.

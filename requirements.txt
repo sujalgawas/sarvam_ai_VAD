@@ -3,3 +3,7 @@ scipy
 kagglehub
 torch
 torchaudio
+huggingface_hub
+pytorch_lightning
+torchcodec
+torchao
